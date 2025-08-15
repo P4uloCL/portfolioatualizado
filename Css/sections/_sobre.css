@@ -1,0 +1,32 @@
+.skills-box {
+  display: inline-block;
+  margin-bottom: 10rem;
+  padding: 1rem 5rem;
+  border: 3px solid black;
+  letter-spacing: 0.5rem;
+  font-weight: bold;
+  font-size: var(--titulo);
+  text-align: center;
+  animation: fadeInUp 1s ease-out;
+  justify-content: center;
+  align-items: center;
+}
+
+.sobre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sobre h2 {
+  font-size: var(--titulo);
+}
+
+.sobre p {
+  font-size: var(--descricao);
+  /* text-align: center; */
+  text-align: justify;
+}

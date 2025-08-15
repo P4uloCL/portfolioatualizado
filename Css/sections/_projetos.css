@@ -1,0 +1,52 @@
+.projetos {
+  padding: 6rem 2rem;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+
+  background-image: url(https://images.pexels.com/photos/1054218/pexels-photo-1054218.jpeg?_gl=1*1li0ark*_ga*NjQ3MDA3NzIyLjE3NTUyNjkxODU.*_ga_8JE65Q40S6*czE3NTUyNjkxODQkbzEkZzAkdDE3NTUyNjkxODQkajYwJGwwJGgw);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  image-rendering: crisp-edges;
+}
+
+.projetos h2 {
+  font-size: var(--titulo);
+}
+
+.projetos h3 {
+  font-size: var(--subtitulo);
+}
+
+.projetos p {
+  font-size: var(--descricao);
+}
+
+.projetos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20rem;
+  padding: 11rem 11rem;
+  color: black;
+  transform: translateY(-3rem);
+}
+
+.projetosTitulo {
+color: rgb(0, 0, 0);
+}
+
+.projetos-card img {
+  width: 30.5rem;
+  border-radius: 1rem;
+  transition: transform 0.7s ease;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  /* backdrop-filter: blur(10px); */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.projetos-card:hover img {
+  transform: scale(1.10);
+}

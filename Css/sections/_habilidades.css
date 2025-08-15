@@ -1,0 +1,28 @@
+.habilidades {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.habilidades p {
+  font-size: var(--subtitulo);
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.habilidades ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  list-style: none;
+  padding: 2rem 0;
+}
+
+.habilidades ul li img {
+  width: 15rem;
+  height: 15rem;
+}

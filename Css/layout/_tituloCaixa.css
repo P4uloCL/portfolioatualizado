@@ -1,0 +1,13 @@
+.skills-box {
+  display: inline-block;
+  margin-bottom: 10rem;
+  padding: 1rem 5rem;
+  border: 3px solid black;
+  letter-spacing: 0.5rem;
+  font-weight: bold;
+  font-size: var(--titulo);
+  text-align: center;
+  animation: fadeInUp 1s ease-out;
+  justify-content: center;
+  align-items: center;
+}

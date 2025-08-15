@@ -1,0 +1,47 @@
+/* ======== TELA PRETA ======== */
+#preloader {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: #000;
+  z-index: 9999;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Área onde os popups vão aparecer */
+.popup-area {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+}
+
+/* ======== ESTILO DOS POPUPS ======== */
+.popup {
+  position: absolute;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.popup img {
+  width: 20px;
+  height: 20px;
+}
+
+/* ======== "OLÁ" FINAL ======== */
+#final-message {
+  position: absolute;
+  color: white;
+  font-size: 3rem;
+  font-family: Arial, sans-serif;
+  opacity: 0;
+  transition: opacity 1s ease;
+}

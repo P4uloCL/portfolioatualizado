@@ -1,0 +1,11 @@
+.social-icons a {
+  transition: all 0.3s ease;
+}
+
+.projetos-card img {
+  transition: transform 0.3s ease;
+}
+
+.btn-contato {
+  transition: 0.3s ease;
+}

@@ -1,0 +1,20 @@
+/* BASE */
+@import url('base/_fonts.css');
+@import url('base/_variables.css');
+@import url('base/_reset.css');
+@import url('base/_utilities.css');
+
+/* LAYOUT */
+@import url('layout/_navigation.css');
+@import url('layout/_header.css');
+@import url('layout/_footer.css');
+
+/* SECTIONS */
+@import url('sections/_sobre.css');
+@import url('sections/_habilidades.css');
+@import url('sections/_projetos.css');
+@import url('sections/_contatos.css');
+
+/* COMPONENTS */
+@import url('components/_preloader.css');
+@import url('animations/_keyframes.css');
