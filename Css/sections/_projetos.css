@@ -26,11 +26,11 @@
 .projetos-grid {
   display: flex;
   flex-wrap: wrap;
+  align-items: stretch;
   justify-content: center;
   gap: 20rem;
-  padding: 11rem 11rem;
-  color: black;
-  transform: translateY(-3rem);
+  padding: clamp(2rem, 6vw, 8rem);
+  color: rgb(0, 0, 0);
 }
 
 .projetosTitulo {

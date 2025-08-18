@@ -3,22 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfólio Paulo C.</title>
+  <title>Portfólio Paulo Costa</title>
+
+  <!-- CSS principal -->
   <link rel="stylesheet" href="Css/main.css">
+
+  <!-- AOS CSS -->
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 <body>
-  <!-- tela de carregamento -->
+
+  <!-- ==================== PRELOADER ==================== -->
   <div id="preloader">
     <div class="loader"></div>
     <div class="popup-area"></div>
     <div id="final-message">Olá!</div>
   </div>
 
-  <!-- CONTEÚDO DO SITE -->
+  <!-- ==================== CONTEÚDO PRINCIPAL ==================== -->
   <main style="display:none;">
-    <!-- ========== BARRA DE NAVEGAÇÃO FIXA NO TOPO ========== -->
-    <nav id="navegator" class="navegator">
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navegator" class="navegator" data-aos="fade-down">
       <ul class="grupo-nav">
         <li><a href="#sobre_mim">Sobre mim</a></li>
         <li><a href="#habilidades">Habilidades</a></li>
@@ -27,10 +33,10 @@
       </ul>
     </nav>
 
-    <!-- ========== SEÇÃO DE APRESENTAÇÃO ========== -->
+    <!-- ========== CABEÇALHO ========== -->
     <section id="inicio" class="cabecalho">
       <div class="apresentacao-container">
-        <div class="apresentacao-left">
+        <div class="apresentacao-left" data-aos="fade-right">
           <h2>Olá! eu sou</h2>
           <h1>Paulo Costa.</h1>
           <h5>Full-Stack Developer / UX Design</h5>
@@ -40,107 +46,73 @@
             <a href="#" target="_blank"><img src="Icons/Social Medias/LinkedIn.svg" alt="LinkedIn"></a>
           </div>
         </div>
-        <div class="apresentacao-right"></div>
+        <div class="apresentacao-right" data-aos="fade-left"></div>
       </div>
-      <!-- Espaço reservado para futura imagem ou elemento visual -->
-      <div><!-- futuro conteúdo visual --></div>
     </section>
 
     <!-- ========== SOBRE MIM ========== -->
     <section id="sobre_mim" class="sobre">
-      <div class="skills-box">
-        <span>Sobre mim</span>
-      </div>
-
-      <div class="sobre-caixa">
+      <div class="skills-box" data-aos="fade-up"><span>Sobre mim</span></div>
+      <div class="sobre-caixa" data-aos="fade-up" data-aos-delay="150">
         <p class="sobre-paragrafo">
-        Sou Paulo Costa, bolsista no programa Jovem Tech, em constante 
-        formação na área de programação, com foco no desenvolvimento 
-        Full-Stack. Tenho como marca pessoal a capacidade de transformar 
-        teoria em prática, buscando sempre encontrar soluções e criar 
-        revoluções no que faço. Para mim, todo resultado provém de um esforço, 
-        e é com esse pensamento que avanço em cada desafio.
-        <br>
-        <br>
-        Meu estilo de trabalho é movido pelo método e organização, mas sempre
-        com abertura para a criatividade quando o momento pede inovação. 
-        Sei trabalhar tanto de forma independente quanto em equipe, 
-        adaptando-me às demandas e ao contexto para atingir o melhor 
-        resultado.
-        <br>
-        <br>
-        No campo técnico, possuo domínio em informática, programação básica e 
-        intermediária, inglês intermediário/avançado, além de experiência com 
-        HTML, CSS e JavaScript em nível intermediário, em constante evolução. 
-        Utilizo ferramentas como Git, GitHub, Figma, Canva e VS Code, e aplico
-        Python para análise de dados, com aprendizado contínuo em Power BI. 
-        Também sou habilidoso no Windows e Pacote Office, com experiência em 
-        melhoria de processos.
-        <br>
-        <br>
-        Além das competências técnicas, trago habilidades interpessoais que 
-        me ajudam a navegar em diferentes cenários: comunicação clara, 
-        organização, resiliência, resolução de problemas, adaptação a 
-        mudanças e colaboração em equipe.
-        <br>
-        <br>
-        Fora do ambiente profissional, tenho interesse por design e mantenho 
-        um estilo de vida ativo, praticando esportes como corrida, natação e 
-        jiu-jitsu, o que fortalece minha disciplina, foco e capacidade de 
-        superação — qualidades que também levo para minha carreira.  
+          Sou Paulo Costa, bolsista no programa Jovem Tech, em constante formação na área de programação, com foco no desenvolvimento Full-Stack...
         </p>
       </div>
     </section>
 
     <!-- ========== HABILIDADES ========== -->
-    <section id="habilidades" class="habilidades">
-      <div class="skills-box">
-        <span>Habilidades</span>
-      </div>
+<section id="habilidades" class="habilidades">
+  <div class="skills-box" data-aos="fade-up"><span>Habilidades</span></div>
 
-      <p>Usando agora</p>
-      <ul>
-        <li><img src="Icons/Usando Agora/CSS.svg" alt="CSS"></li>
-        <li><img src="Icons/Usando Agora/HTML.svg" alt="HTML"></li>
-        <li><img src="Icons/Usando Agora/JS.svg" alt="JavaScript"></li>
-        <li><img src="Icons/Usando Agora/NodeJs.svg" alt="NodeJS"></li>
-        <li><img src="Icons/Usando Agora/Python.svg" alt="Python"></li>
-      </ul>
+  <p data-aos="fade-right" data-aos-delay="100">Usando agora</p>
+  <ul class="habilidades-list">
+    <li class="skill css" data-aos="zoom-in" data-aos-delay="200">
+      <img src="Icons/Usando Agora/CSS.svg" alt="CSS" data-color="Icons/Usando Agora/CSS-COLOR.svg">
+    </li>
+    <li class="skill html" data-aos="zoom-in" data-aos-delay="300">
+      <img src="Icons/Usando Agora/HTML.svg" alt="HTML" data-color="Icons/Usando Agora/HTML-COLOR.svg">
+    </li>
+    <li class="skill js" data-aos="zoom-in" data-aos-delay="400">
+      <img src="Icons/Usando Agora/JS.svg" alt="JavaScript" data-color="Icons/Usando Agora/JS-COLOR.svg">
+    </li>
+    <li class="skill node" data-aos="zoom-in" data-aos-delay="500">
+      <img src="Icons/Usando Agora/NodeJs.svg" alt="NodeJS" data-color="Icons/Usando Agora/NodeJs-COLOR.svg">
+    </li>
+    <li class="skill python" data-aos="zoom-in" data-aos-delay="600">
+      <img src="Icons/Usando Agora/Python.svg" alt="Python" data-color="Icons/Usando Agora/Python-COLOR.svg">
+    </li>
+  </ul>
 
-      <p>Aprendendo</p>
-      <ul>
-        <li><img src="Icons/Aprendendo/Figma.svg" alt="Figma"></li>
-        <li><img src="Icons/Aprendendo/React.svg" alt="React"></li>
-        <li><img src="Icons/Aprendendo/JSS.svg" alt="Jss"></li>
-      </ul>
+  <p data-aos="fade-right" data-aos-delay="700">Aprendendo</p>
+  <ul class="habilidades-list">
+    <li class="skill figma" data-aos="zoom-in" data-aos-delay="800">
+      <img src="Icons/Aprendendo/Figma.svg" alt="Figma" data-color="Icons/Aprendendo/Figma-COLOR.svg">
+    </li>
+    <li class="skill react" data-aos="zoom-in" data-aos-delay="900">
+      <img src="Icons/Aprendendo/React.svg" alt="React" data-color="Icons/Aprendendo/React-COLOR.svg">
+    </li>
+    <li class="skill jss" data-aos="zoom-in" data-aos-delay="1000">
+      <img src="Icons/Aprendendo/JSS.svg" alt="JSS" data-color="Icons/Aprendendo/JSS-COLOR.svg">
+    </li>
+  </ul>
+</section>
 
-      <p>Outras habilidades</p>
-      <ul>
-        <li><img src="" alt=""></li>
-      </ul>
-    </section>
-    
     <!-- ========== PORTFÓLIO / PROJETOS ========== -->
     <section id="projetos" class="projetos">
-      <div class="skills-box">
-        <span class="projetosTitulo">Projetos</span>
-      </div>
-
+      <div class="skills-box" data-aos="fade-up"><span class="projetosTitulo">Projetos</span></div>
       <div class="projetos-grid">
-        <div class="projetos-card">
-          <img src="Icons/Portfólio/insert image here.png" alt="Projeto 1">
+        <div class="projetos-card" data-aos="zoom-in" data-aos-delay="100">
+          <img src="" alt="Projeto 1">
           <h3>Título do Projeto</h3>
           <p>Descrição do projeto</p>
         </div>
-
-        <div class="projetos-card">
-          <img src="Icons/Portfólio/insert image here.png" alt="Projeto 2">
+        <div class="projetos-card" data-aos="zoom-in" data-aos-delay="200">
+          <img src="" alt="Projeto 2">
           <h3>Título do Projeto</h3>
           <p>Descrição do projeto</p>
         </div>
-
-        <div class="projetos-card glass">
-          <img src="Icons/Portfólio/insert image here.png" alt="Projeto 3">
+        <div class="projetos-card glass" data-aos="zoom-in" data-aos-delay="300">
+          <img src="" alt="Projeto 3">
           <h3>Título do Projeto</h3>
           <p>Descrição do projeto</p>
         </div>
@@ -149,14 +121,12 @@
 
     <!-- ========== CONTATOS ========== -->
     <section class="contatos" id="contatos">
-      <div class="skills-box">
-        <span>Contatos</span>
-      </div>
-      <p>Se você tem uma ideia, projeto ou proposta, 
-        estou aberto para ouvir e colaborar. Preencha o 
-        formulário abaixo e retornarei o mais breve possível.</p>
+      <div class="skills-box" data-aos="fade-up"><span>Contatos</span></div>
+      <p data-aos="fade-up" data-aos-delay="100">
+        Se você tem uma ideia, projeto ou proposta, estou aberto para ouvir e colaborar. Preencha o formulário abaixo e retornarei o mais breve possível.
+      </p>
 
-      <form>
+      <form data-aos="fade-up" data-aos-delay="200">
         <label for="nome">Nome:</label>
         <input type="text" id="nome" name="nome" required>
 
@@ -169,13 +139,196 @@
         <button type="submit">Enviar</button>
       </form>
     </section>
+
   </main>
 
-  <!-- Scripts ao final para evitar bloqueio de renderização -->
-  <script defer src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
-  <script defer src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
-  <script defer src="https://unpkg.com/aos@next/dist/aos.js"></script>
-  <script>document.addEventListener('DOMContentLoaded',()=>AOS.init());</script>
-  <script defer src="JS/preloader.js"></script>
+  <!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+  <p>© 2025 Paulo Costa. Todos os direitos reservados.</p>
+  <div class="social-icons">
+    <a href="https://github.com/teuUser" target="_blank">🐙</a>
+    <a href="https://linkedin.com/in/teuUser" target="_blank">💼</a>
+  </div>
+</footer>
+
+
+  <!-- ==================== SCRIPTS ==================== -->
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+  <!-- GSAP + Plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Preloader com Popups + AOS -->
+  <script>
+    // ==================== ELEMENTOS ====================
+    const areaPopups = document.querySelector('.popup-area');
+    const mensagemFinal = document.getElementById('final-message');
+    const conteudoSite = document.querySelector('main');
+    const preloader = document.getElementById('preloader');
+
+    // ==================== TECNOLOGIAS ====================
+    const tecnologias = [
+      { nome: "HTML", icone: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
+      { nome: "CSS", icone: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
+      { nome: "JavaScript", icone: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+      { nome: "React", icone: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+      { nome: "Node.js", icone: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
+      { nome: "Git", icone: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
+    ];
+
+    // ================= Swap SVG color on hover / focus / touch =================
+(function() {
+  const imgs = document.querySelectorAll('.habilidades-list .skill img[data-color]');
+
+  // Preload color images
+  imgs.forEach(img => {
+    const colorSrc = img.dataset.color;
+    if (colorSrc) {
+      const pre = new Image();
+      pre.src = colorSrc;
+      // store original for fallback
+      img.dataset.originalSrc = img.src;
+    }
+  });
+
+  // Helper: swap to color
+  function toColor(img) {
+    const colorSrc = img.dataset.color;
+    if (!colorSrc) return;
+    if (img.src === colorSrc) return;
+    img.style.opacity = 0; // fade
+    setTimeout(() => { img.src = colorSrc; img.style.opacity = 1; }, 150);
+  }
+
+  // Helper: revert to original
+  function toOriginal(img) {
+    const original = img.dataset.originalSrc || img.src;
+    if (img.src === original) return;
+    img.style.opacity = 0;
+    setTimeout(() => { img.src = original; img.style.opacity = 1; }, 150);
+  }
+
+  // Mouse enter / leave
+  imgs.forEach(img => {
+    const li = img.closest('.skill');
+
+    // hover
+    li.addEventListener('mouseenter', () => toColor(img));
+    li.addEventListener('mouseleave', () => toOriginal(img));
+
+    // keyboard focus (accessibility)
+    li.setAttribute('tabindex', '0'); // torna focusable se não for link/button
+    li.addEventListener('focus', () => toColor(img));
+    li.addEventListener('blur', () => toOriginal(img));
+
+    // touch: toggle on first touch, revert on second
+    let touched = false;
+    li.addEventListener('touchstart', (e) => {
+      e.stopPropagation();
+      if (!touched) {
+        toColor(img);
+        touched = true;
+      } else {
+        toOriginal(img);
+        touched = false;
+      }
+      // pequena proteção para não disparar click nativo
+      setTimeout(() => touched = false, 1200);
+    }, {passive: true});
+  });
+})();
+
+
+    // ==================== FUNÇÃO PARA CRIAR POPUPS ====================
+    function criarPopup() {
+      const tecnologia = tecnologias[Math.floor(Math.random() * tecnologias.length)];
+      const popup = document.createElement('div');
+      popup.classList.add('popup');
+
+      if (tecnologia.icone) {
+        const imagem = document.createElement('img');
+        imagem.src = tecnologia.icone;
+        popup.appendChild(imagem);
+      }
+
+      popup.appendChild(document.createTextNode(tecnologia.nome));
+
+      popup.style.top = Math.random() * 90 + "%";
+      popup.style.left = Math.random() * 90 + "%";
+
+      areaPopups.appendChild(popup);
+
+      setTimeout(() => {
+        popup.style.opacity = 1;
+        popup.style.transform = "scale(1.5)";
+      }, 50);
+
+      setTimeout(() => {
+        popup.style.opacity = 0;
+        popup.style.transform = "scale(3)";
+        setTimeout(() => popup.remove(), 500);
+      }, 1000);
+    }
+
+    let intervaloPopups = setInterval(criarPopup, 200);
+
+    // Mensagem final
+    setTimeout(() => {
+      clearInterval(intervaloPopups);
+      mensagemFinal.style.opacity = 1;
+    }, 4000);
+
+    // Esconder preloader e mostrar site
+    setTimeout(() => {
+      mensagemFinal.style.opacity = 0;
+      preloader.style.transition = "opacity 1s ease";
+      preloader.style.opacity = 0;
+
+      setTimeout(() => {
+        preloader.remove();
+        conteudoSite.style.display = 'block';
+
+        // ==================== INICIALIZAÇÃO DO AOS ====================
+        if (typeof AOS !== 'undefined') {
+          AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 120
+          });
+        }
+
+        // ==================== SCROLL SUAVE COM GSAP ====================
+        gsap.registerPlugin(ScrollToPlugin);
+
+        const header = document.querySelector('.navegator');
+        const offsetY = header ? header.offsetHeight + 8 : 0;
+
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+          link.addEventListener('click', e => {
+            const href = link.getAttribute('href');
+            if (!href || href === '#') return;
+
+            const target = document.querySelector(href);
+            if (!target) return;
+
+            e.preventDefault();
+            gsap.to(window, {
+              duration: 1,
+              ease: 'power2.out',
+              scrollTo: { y: target, offsetY }
+            });
+          });
+        });
+
+      }, 1000);
+    }, 5500);
+
+  </script>
+
+
 </body>
 </html>

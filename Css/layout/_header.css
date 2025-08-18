@@ -1,12 +1,11 @@
-.cabecalho {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  min-height: 100vh;
-  width: 100%;
-  background-color: #000;
-  color: white;
-  gap: 5rem;
+.cabecalho{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  /* branco até ~63%, depois preto – ajuste o ângulo/percentual ao seu gosto */
+  background: linear-gradient(66deg, #c2c2c215 10% 56%, #000 56% 100%);
+  color:#111;
+  overflow:hidden;
 }
 
 .cabecalho h2 {
@@ -26,26 +25,16 @@
   opacity: 0.3;
 }
 
-#botao-home {
-  width: 3.5rem;
-}
-
 .apresentacao-container {
-  display: flex;
-  height: 100vh;
-  width: 100%;
-  clip-path: polygon(0 0, 45% 0, 70% 100%, 0 100%);
-  background: linear-gradient(to right, #e5e5e5 50%, black 50%);
+  width:100%;
+  max-width:1200px;   /* opcional */
+  padding: clamp(2rem, 6vw, 8rem);
+  display:flex;
+  align-items:center;
 }
 
 .apresentacao-left {
   flex: 1;
-  padding: 10rem 6rem;
-  color: #000;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  background-color: #ffffff;
 }
 
 .apresentacao-left h2 {
@@ -62,7 +51,7 @@
 .apresentacao-left h5 {
   font-size: 1.8rem;
   font-weight: 400;
-  opacity: 0.5; 
+  opacity: 0.5;
 }
 .apresentacao-left .social-icons {
   margin-top: 2rem;
@@ -88,20 +77,19 @@
 }
 
 .apresentacao-right {
-  flex: 1;
-  background-color: #ffffff;
+  display: none;
 }
 
 .btn-contato {
-  background-color: white;
+  background-color: rgba(255, 255, 255, 0.842);
   color: black;
   padding: 0.6rem 1.4rem;
   border-radius: 20px;
   font-weight: bold;
   font-size: 1.5rem;
-  transition: 0.3s ease;
+  transition: 5s ease;
 }
 
 .btn-contato:hover {
-  background-color: #eeeeee;
+  background-color: #ffffff;
 }

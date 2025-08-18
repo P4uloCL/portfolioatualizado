@@ -18,3 +18,6 @@
 /* COMPONENTS */
 @import url('components/_preloader.css');
 @import url('animations/_keyframes.css');
+
+/* CAIXA DE TITULOS */
+@import url('layout/_tituloCaixa.css');

@@ -17,7 +17,7 @@
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 2rem;
+  gap: 10rem;
   list-style: none;
   padding: 2rem 0;
 }
@@ -25,4 +25,39 @@
 .habilidades ul li img {
   width: 15rem;
   height: 15rem;
+}
+
+.habilidades-list {
+  display: flex;
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.skill {
+  width: 88px;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: transparent; /* sem cor, já que o icon é BW */
+  cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease;
+  outline: none;
+}
+
+.skill img {
+  width: 48px;
+  height: auto;
+  display: block;
+  transition: opacity .18s ease, transform .18s ease;
+}
+
+/* leve elevação no hover/focus */
+.skill:hover,
+.skill:focus {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.14);
 }

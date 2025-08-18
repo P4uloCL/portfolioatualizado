@@ -1,8 +1,10 @@
+// ==================== ELEMENTOS ====================
 const areaPopups = document.querySelector('.popup-area');
 const mensagemFinal = document.getElementById('final-message');
 const conteudoSite = document.querySelector('main');
+const preloader = document.getElementById('preloader');
 
-// Lista de tecnologias e ícones
+// ==================== TECNOLOGIAS ====================
 const tecnologias = [
   { nome: "HTML", icone: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
   { nome: "CSS", icone: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
@@ -12,7 +14,7 @@ const tecnologias = [
   { nome: "Git", icone: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
 ];
 
-// Função para criar popups aleatórios
+// ==================== FUNÇÃO PARA CRIAR POPUPS ====================
 function criarPopup() {
   const tecnologia = tecnologias[Math.floor(Math.random() * tecnologias.length)];
   const popup = document.createElement('div');
@@ -23,6 +25,7 @@ function criarPopup() {
     imagem.src = tecnologia.icone;
     popup.appendChild(imagem);
   }
+
   popup.appendChild(document.createTextNode(tecnologia.nome));
 
   // Posição aleatória
@@ -45,24 +48,35 @@ function criarPopup() {
   }, 1000);
 }
 
-// Criar popups continuamente
+// ==================== EXECUÇÃO DOS POPUPS ====================
 let intervaloPopups = setInterval(criarPopup, 200);
 
-// Depois de 4 segundos, parar popups e mostrar a mensagem
+// ==================== FINALIZAÇÃO DO PRELOADER ====================
+
+// Mostrar mensagem final após 4s
 setTimeout(() => {
   clearInterval(intervaloPopups);
   mensagemFinal.style.opacity = 1;
 }, 4000);
 
-// Depois de 5.5 segundos, esconder mensagem e mostrar o site
+// Esconder preloader e mostrar conteúdo após 5.5s
 setTimeout(() => {
   mensagemFinal.style.opacity = 0;
-  const preloader = document.getElementById('preloader');
-  preloader.style.opacity = 0;
   preloader.style.transition = "opacity 1s ease";
+  preloader.style.opacity = 0;
 
   setTimeout(() => {
     preloader.remove();
     conteudoSite.style.display = 'block';
+
+    // ==================== INICIALIZAÇÃO DO AOS ====================
+    if (typeof AOS !== 'undefined') {
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 120
+      });
+    }
+
   }, 1000);
 }, 5500);
