@@ -5,7 +5,6 @@
 }
 
 body, html {
-  scroll-behavior: smooth;
   font-family: "Raleway", sans-serif;
   background: radial-gradient(circle, #ffffff, #9f9f9f89);
   height: 100vh;
@@ -13,20 +12,10 @@ body, html {
 }
 
 section {
-  min-height: 100vh;
-  width: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: center; /* centraliza conteúdo verticalmente */
+  justify-content: center; /* centraliza verticalmente o conteúdo */
   align-items: center;     /* centraliza horizontalmente */
-  padding: 4rem 2rem;      /* respiro interno */
+  padding: 120px 20px;      /* espaçamento interno (pode ajustar) */
   box-sizing: border-box;
-}
-
-#inicio, #projetos, #contatos {
-  height: 100vh;
-}
-
-#sobre_mim, #habilidades {
-  min-height: 100vh;
 }
